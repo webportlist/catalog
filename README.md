@@ -147,6 +147,7 @@
 - [Genital Jousting](https://github.com/degloved-net/genital-jousting) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [Geometry Dash](https://github.com/AlexBoops/geometry-dash-webport) - port by [bog/aukauk](https://github.com/aukauk)
 - [Getting Over It](https://github.com/genizy/web-port/tree/main/getting-over-it) - Ported by [slqnt](https://github.com/slqntdevss)
+- [Gladio Mori](https://github.com/Down1oads/GladioMoriPort) - port by [down1oads](https://github.com/Down1oads)
 - [Gorilla Tag](https://github.com/web-ports/gorilla-tag), [2](https://github.com/xxskidxx69420-ai/gtag-webgl), [3](https://github.com/xxskidxx69420-ai/gtag-winterfeb2023-webgl) - port by [boolonx dot com](https://boolonx.com/)
 - [Granny](https://github.com/web-ports/granny), [2](https://github.com/woahhcrackers/GrannyWeb) - ports by [bread](https://github.com/genizy), [crackers](https://GitHub.com/woahhcrackers)
 - [Granny 2](https://github.com/web-ports/granny-2) - port by [bread](https://github.com/genizy)
