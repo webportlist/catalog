@@ -1,6 +1,7 @@
 # web ports
 #### forked from https://github.com/gays-studio/web-port-list but updated more frequently 
 - [-3](https://github.com/aukak/-3) - port by [bog](https://github.com/puffrs)
+- [0 A.D.](https://github.com/smackabooble/oad) - port by [kalakaritzu](https://github.com/kalakaritzu)
 - [20 Minutes Till Dawn](https://github.com/web-ports/20-minutes) - port by bog and rah
 - [60 Seconds!](https://github.com/usheje883-maker/60-Seconds-Webport) - port by [ThatWirdGuy](https://github.com/usheje883-maker)
 - [A Bite at Freddy's](https://github.com/freebuisness/assets/tree/main/258) - port by [bread](https://github.com/genizy)
@@ -42,6 +43,7 @@
 - [Before Close](https://github.com/xxuep/before-close-webport) - port by [doof](https://github.com/xxuep)
 - [Bendy and The Ink Machine](https://github.com/woahhcrackers/BATIMWeb) - port by [crackers](https://github.com/woahhcrackers)
 - [BERGENTRUCK 201x](https://github.com/genizy/web-port/tree/main/bergentruck) - Ported by [bread](https://github.com/genizy)
+- [Big Weiner](https://github.com/slqntdevss/BigWeinerPort) - port by [slqnt](https://github.com/slqntdevss)
 - [Blasphemous](https://blasphomeus-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Black Hole Fishing](https://github.com/mynamescrax/gamesforaetheris/tree/main/blackholefishing) - port by [crax](https://github.com/mynamescrax)
 - [Block Blast](https://github.com/dudeluther/bb-port) - port by [dudeluther](https://github.com/dudeluther)
@@ -49,6 +51,7 @@
 - [Bloons Tower Defense 6](https://github.com/SomeRandomFella/portsandrips/tree/master/btd6) - port by [sexyplankton](https://github.com/SomeRandomFella)
 - [boil Noodles at Night](https://github.com/SomeRandomFella/portsandrips/tree/master/boilnoodles) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Bonerooms](https://github.com/Down1oads/BonerWeb) - port by [down1oads](https://github.com/Down1oads)
+- [Bowerwhelm](https://github.com/slqntdevss/BowerwhelmPort) - port by [slqnt](https://github.com/slqntdevss)
 - [Brawlhalla](https://truffled.lol/games/brawlhalla/index.html) - Ported by [bog](https://github.com/puffrs)
 - [Brotato](https://github.com/degloved-net/brotato-web), [2](https://github.com/BlueGameMC/BrotatoWeb), [3](https://github.com/gays-studio/brotato-webport/) - ported by [Cirsius](https://github.com/Cirsius)
 - [Buckshot Roulette](https://github.com/genizy/web-port/tree/main/buckshot-roulette), [2](https://github.com/Stratus-Games/Buckshot-NEWEST-Port) - Ported by [bread](https://github.com/genizy), latest ver by glitch
@@ -81,6 +84,7 @@
 - [Crashout Crew](https://github.com/larpinguser/dotripports/tree/main/CrashoutCrew-WebGL) - port by [x8r](https://github.com/x8rr)
 - [Cruelty Squad](https://github.com/imt00dizzy/cruelty-squad), [2](https://github.com/web-ports/cruelty-squad) - port by [dizzy](https://github.com/imt00dizzy)
 - [Cuphead](https://github.com/web-ports/cuphead/), [2](https://github.com/woahhcrackers/CupheadWeb) - Ported by [bread](https://github.com/genizy), Decomp by [SpanishFreddy](https://github.com/spanishfreddy) and [koi/_flixel](https://oldgrounds.xyz/)
+- [Customer Support](https://github.com/slqntdevss/CustomerSupportPort) - port by [slqnt](https://github.com/slqntdevss)
 - [Cut The Rope: Ascension To Heaven](https://github.com/ajtabjs/wl-ports2/tree/main/ctr-ath) - port by [aj](https://github.com/ajtabjs)
 - [Dawnfolk](https://github.com/degloved-net/dawnfolk) - port by [cirsius](https://github.com/cirsius)
 - [Dead Plate](https://github.com/genizy/web-port/tree/main/dead-plate) - Ported by [bread](https://github.com/genizy)
@@ -104,6 +108,8 @@
 - [Duck Life 8: Adventure](https://github.com/web-ports/duck-8) - Ported by [bog](https://github.com/puffrs)
 - [Dude, Stop](https://github.com/dashiellbenton/ports/tree/main/dudestop) - Ported by [dasher](https://github.com/dashiellbenton)
 - [Dumb Ways to Die (v1.6)](https://github.com/web-ports/dumb-ways-to-die) - port by [bread](https://github.com/genizy)
+- [Eat The Rich](slqntdevss/EatTheRichPort) - port by [slqnt](https://github.com/slqntdevss)
+- [Egg Fried Rice](https://github.com/slqntdevss/EggFriedRicePort) - port by [slqnt](https://github.com/slqntdevss)
 - [Endacopia](https://github.com/linkawaken1979-alt/endacopia-) - port by [unanymouse](https://github.com/unanymousevr)
 - [Fallout 2](https://github.com/AlexBoops/Fallout-2-Web) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Fear and Hunger](https://github.com/web-ports/fear-and-hunger) - port by [bread](https://github.com/genizy)
@@ -149,6 +155,7 @@
 - [Getting Over It](https://github.com/genizy/web-port/tree/main/getting-over-it) - Ported by [slqnt](https://github.com/slqntdevss)
 - [Gladio Mori](https://github.com/Down1oads/GladioMoriPort) - port by [down1oads](https://github.com/Down1oads)
 - [Gorilla Tag](https://github.com/web-ports/gorilla-tag), [2](https://github.com/xxskidxx69420-ai/gtag-webgl), [3](https://github.com/xxskidxx69420-ai/gtag-winterfeb2023-webgl) - port by [boolonx dot com](https://boolonx.com/)
+- [Go To Bed](https://github.com/slqntdevss/GTBPort) - port by [slqnt](https://github.com/slqntdevss)
 - [Granny](https://github.com/web-ports/granny), [2](https://github.com/woahhcrackers/GrannyWeb) - ports by [bread](https://github.com/genizy), [crackers](https://GitHub.com/woahhcrackers)
 - [Granny 2](https://github.com/web-ports/granny-2) - port by [bread](https://github.com/genizy)
 - [Granny 3](https://github.com/mynamescrax/gamesforaetheris/tree/main/granny3) - port by [crax](https://github.com/mynamescrax)
@@ -267,6 +274,7 @@
 - [Portal](https://github.com/AlexBoops/portal-1-port) - ported by [crackers](https://github.com/woahhcrackers)
 - [POSTAL](https://github.com/leahanderson1/POSTAL-WASM) - port by [Leah Anderson](https://github.com/leahanderson1)
 - [Power Hover](https://github.com/web-ports/power-hover) - port by [bread](https://github.com/genizy)
+- [Pretend It's Not There](https://github.com/slqntdevss/PINTPort) - port by [slant](https://github.com/slqntdevss)
 - [Psychopomp](https://github.com/z4laxis/PsychopompWebport) - port by [zalaxis](https://github.com/z4laxis)
 - [Quake](https://github.com/GMH-Code/Qwasm) - port by [GMH-Code](https://github.com/GMH-Code)
 - [Quake 2](https://github.com/GMH-Code/Qwasm2) - port by [GMH-Code](https://github.com/GMH-Code)
@@ -294,6 +302,7 @@
 - [Shrimpio](https://github.com/goodmeals/shrimpio) - port by [bog](https://github.com/puffrs)
 - [Side Effects](https://github.com/gn-math/assets/tree/main/318), [2](https://sideeffectswasm.pages.dev/) - port by [bread](https://github.com/genizy), 2 by [teaser.lua](https://github.com/teaserlua)
 - [Skate 3](https://skate.aaddpp.lol/)
+- [The Elder Scrolls V: Skyrim](https://github.com/linkawaken1979-alt/Slqnts-skyrim-port-but-with-an-autoloader) - port by [slant](https://github.com/slqntdevss)
 - [Slay the Spire](https://truffled.lol/games/sts/index.html) - Ported by [Bog](https://github.com/puffrs)
 - [Slender: The Eight Pages](https://github.com/genizy/web-port/tree/main/slender) - Ported by [bread](https://github.com/genizy)
 - [Slenderina The Cellar](https://github.com/Reeyuki/slenderina) - port by [reeyuki](https://reeyuki.neocities.org/)
@@ -383,6 +392,7 @@
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
 - [You Want Half a Mounds Bar](https://github.com/wasm-rip/You-Want-Half-A-Mounds-Bar-Web) - port by dude
 - [Your Only Move is Hustle](https://github.com/web-ports/yomi-hustle) - port by [bog](https://github.com/puffrs)
+- [Your Painting, Sir](https://nawsif.github.io/ypsrip/) - port by [ThatGuyGamer](https://discord.com/users/1193409847710994525)
 - [Youtubers Life OMG!](https://github.com/Reeyuki/ytlifeomg) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Yume Nikki](https://github.com/genizy/web-port/tree/main/yume-nikki) - Ported by [bread](https://github.com/genizy)
 - [Zato](https://github.com/z4laxis/ZatoWebport) - port by [zalaxis](https://github.com/z4laxis)
