@@ -202,7 +202,7 @@
 - [Lacey's Flash Games](https://github.com/genizy/web-port/tree/main/lacysflashgames) - Ported by [bread](https://github.com/genizy)
 - [Leaf Blower Revolution - Idle Game](https://github.com/mtnskye/LeafBlowerRevolutionWebPort) - port by [mtnskye](https://github.com/mtnskye)
 - [LEGOLAND (1999)](https://github.com/facundosterzerforino/legoland-port) - port by [facundosterzerforino](https://github.com/facundosterzerforino)
-- [Let Me Inside](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/LetMeInside) - port by port by [Musashi](https://github.com/SnakierdoorCode)
+- [Let Me Inside](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/LetMeInside) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [Lethal Ape](https://github.com/web-ports/lethal-ape) - port by [98Corbins](https://98.c0rbin.fun/)
 - [Limbo](https://truffled.lol/games/limbo/index.html) - Ported by [Bog](https://github.com/puffrs)
 - [Lobotomy Corporation](https://github.com/Reeyuki/lobcorp) - port by [reeyuki](https://reeyuki.neocities.org)
