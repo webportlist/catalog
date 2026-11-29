@@ -132,6 +132,7 @@
 - [Five Nights at Frickbear's 3](https://github.com/Reeyuki/frickbears3port/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Five Nights at Shrek's Hotel 2](https://github.com/AlexBoops/FNASH2/) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Five Nights in Anime 3D](https://github.com/Reeyuki/fivenightsanime3dport) - port by [reeyuki](https://reeyuki.neocities.org/)
+- [Flow Free](https://nawsif.github.io/flowrip/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Flying Gorilla 3D](https://github.com/web-ports/flying-gorilla) - port by [98corbins](https://98.c0rbin.fun/)
 - [FNAF](https://github.com/genizy/fnaf/tree/main/1) - Ported by [irv77](https://github.com/irv77), fixed by [bread](https://github.com/genizy)
 - [FNAF: Blood & Gears (Demo)](https://github.com/UMMMM-GUYSSS/Five-Nights-at-Freddy-s-Blood---Gears) - port by [yourlosingblood](https://github.com/UMMMM-GUYSSS)
