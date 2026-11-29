@@ -42,6 +42,7 @@
 - [Before Close](https://github.com/xxuep/before-close-webport) - port by [doof](https://github.com/xxuep)
 - [Bendy and The Ink Machine](https://github.com/woahhcrackers/BATIMWeb) - port by [crackers](https://github.com/woahhcrackers)
 - [BERGENTRUCK 201x](https://github.com/genizy/web-port/tree/main/bergentruck) - Ported by [bread](https://github.com/genizy)
+- [Blasphemous](https://blasphomeus-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Black Hole Fishing](https://github.com/mynamescrax/gamesforaetheris/tree/main/blackholefishing) - port by [crax](https://github.com/mynamescrax)
 - [Block Blast](https://github.com/dudeluther/bb-port) - port by [dudeluther](https://github.com/dudeluther)
 - [BLOODMONEY!](https://github.com/genizy/web-port/tree/main/bloodmoney) - Ported by [bread](https://github.com/genizy)
