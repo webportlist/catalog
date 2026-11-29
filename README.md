@@ -285,7 +285,7 @@
 - [Sex with Hitler](https://github.com/q-29/swhport-fixed) - port by [aj](https://github.com/ajtabjs), fixed by [q-29](https://github.com/q-29)
 - [Shift at Midnight](https://github.com/slqntdevss/ShiftAtMidnightPort) - port by [slant](https://github.com/slqntdevss)
 - [Shrimpio](https://github.com/goodmeals/shrimpio) - port by [bog](https://github.com/puffrs)
-- [Side Effects](https://github.com/gn-math/assets/tree/main/318) - port by [bread](https://github.com/genizy)
+- [Side Effects](https://github.com/gn-math/assets/tree/main/318), [2](https://sideeffectswasm.pages.dev/) - port by [bread](https://github.com/genizy), 2 by [teaser.lua](https://github.com/teaserlua)
 - [Skate 3](https://skate.aaddpp.lol/)
 - [Slay the Spire](https://truffled.lol/games/sts/index.html) - Ported by [Bog](https://github.com/puffrs)
 - [Slender: The Eight Pages](https://github.com/genizy/web-port/tree/main/slender) - Ported by [bread](https://github.com/genizy)
