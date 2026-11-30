@@ -362,6 +362,7 @@
 - [Team Fortress 2](https://tf2.riddy.workers.dev/) - port by [riddy](https://github.com/riddddy)
 - [Terraria](https://github.com/MercuryWorkshop/terraria-wasm), [2](https://github.com/web-ports/terraria) - ported by [Mercury Workshop](https://github.com/MercuryWorkshop), modified by [bread](https://github.com/genizy)
 - [That's Not My Neighbor](https://github.com/genizy/web-port/tree/main/thats-not-my-neighbor) - Ported by [bread](https://github.com/genizy)
+- [The Baby In Yellow](https://tbiy.zaddy.space) - port by [zaddy](http://zaddy.ftp.sh)
 - [The Binding of Isaac: Repentance](https://github.com/chiikabu/the-browsing-of-isaac) - port by [chiikabu](https://github.com/chiikabu)
 - [The Choicer Voicer](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/ChoicerVoicer) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [The Deadseat](https://github.com/TheBlehLollipop/The-Deadseat-Webport), [2](https://github.com/genizy/web-port/tree/main/deadseat) - Ported by [Lolipop](https://github.com/TheBlehLollipop)
