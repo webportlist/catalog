@@ -365,7 +365,7 @@
 - [The Binding of Isaac: Repentance](https://github.com/chiikabu/the-browsing-of-isaac) - port by [chiikabu](https://github.com/chiikabu)
 - [The Choicer Voicer](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/ChoicerVoicer) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [The Deadseat](https://github.com/TheBlehLollipop/The-Deadseat-Webport), [2](https://github.com/genizy/web-port/tree/main/deadseat) - Ported by [Lolipop](https://github.com/TheBlehLollipop)
-- [The Escapists 2](https://escapists2.riddy.workers.dev/) - port by [riddy](https://github.com/riddddy)
+- [The Escapists 2](https://github.com/riddddy/Escapists-2-WebGL) - port by [riddy](https://github.com/riddddy)
 - [The Happyhills Homicide 2](https://nawsif.github.io/hhh2/) - port by [zaddy](http://zaddy.ftp.sh)
 - [The Legend of Zelda: Twilight Princess](https://github.com/caribbeansc/dusklight) - port by [Jean Calderon](https://github.com/caribbeansc)
 - [The Man From the Window](https://github.com/genizy/web-port/tree/main/the-man-in-the-window) - Ported by [bread](https://github.com/genizy)
