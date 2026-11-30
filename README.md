@@ -282,6 +282,7 @@
 - [Quake 2](https://github.com/GMH-Code/Qwasm2) - port by [GMH-Code](https://github.com/GMH-Code)
 - [Quake 3](https://q3.pieter.com/)
 - [Rabbids Go Home](https://github.com/teaserlua/rabbids-go-home-web-port) - port by [teaser.lua](https://github.com/teaserlua)
+- [Racing in Car 2021](https://nostaligafun.pages.dev/games/games-accualy/ANDROID/RacingInCar2021_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [RAFT](https://github.com/genizy/web-port/tree/main/raft) - Ported by Ashen Arrow
 - [Rain World](https://stelight.games/play/webports/stellite.games/stellite/rain-world/) - Ported by [EndlessVortex](https://github.com/MovByte)
 - [Raldi's Crackhouse](https://github.com/woahhcrackers/RaldiWeb-LEGACY) - port by [crackers](https://github.com/woahhcrackers)
