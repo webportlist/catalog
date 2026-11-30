@@ -55,6 +55,7 @@
 - [Brawlhalla](https://truffled.lol/games/brawlhalla/index.html) - Ported by [bog](https://github.com/puffrs)
 - [Brotato](https://github.com/degloved-net/brotato-web), [2](https://github.com/BlueGameMC/BrotatoWeb), [3](https://github.com/gays-studio/brotato-webport/) - ported by [Cirsius](https://github.com/Cirsius)
 - [Buckshot Roulette](https://github.com/genizy/web-port/tree/main/buckshot-roulette), [2](https://github.com/Stratus-Games/Buckshot-NEWEST-Port) - Ported by [bread](https://github.com/genizy), latest ver by glitch
+- [Bus Derby](http://busderby.zaddy.space/) - port by [zaddy](http://zaddy.ftp.sh)
 - [Call of Duty 4: Modern Warfare](https://github.com/linkawaken1979-alt/kisakcod) - port by [slqnt](https://github.com/slqntdevss)
 - [Call of Duty: Black Ops](https://vel.gg/bsz)
 - [Candy Crush Friends Saga](https://nostaligafun.pages.dev/games/games-accualy/ANDROID/CandyCrushFriendsSaga_Data/index.html) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
