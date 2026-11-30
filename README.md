@@ -125,6 +125,7 @@
 - [Fears to Fathom: Home Alone](https://github.com/slqntdevss/FTFHAPort) - Ported by [slqnt](https://github.com/slqntdevss)
 - [Feed & Grow Fish](https://github.com/Reeyuki/FeedAndGrowFishPort) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Feed the Pit](https://github.com/idkdl/feedthepit-src) - port by [wind](https://github.com/idkdl)
+- [Feral Harbor](https://github.com/Reeyuki/feral-harbor) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [FEZ](https://github.com/degloved-net/FEZ/tree/main/FEZ) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [FIH](https://github.com/InsayneBoko/fih-port/tree/main/port) - port by [InsayneBoko](https://github.com/InsayneBoko)
 - [Find The Needle](https://nawsif.github.io/FindTheNeedle/) - port by [zaddy](http://zaddy.ftp.sh)
