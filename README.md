@@ -80,6 +80,7 @@
 - [Click to Ten](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/click-to-ten) - port by [BestSpark687090](https://github.com/BestSpark687090)
 - [Clover Pit](https://github.com/web-ports/clover-pit) - port by [bread](https://github.com/genizy)
 - [Clustertruck](https://github.com/wasmdotrip/Clustertruck-Port) - port by [NotRexed](https://github.com/NotRexed)
+- [Cooking Fever](https://cf.zaddy.space) - port by [zaddy](http://zaddy.ftp.sh)
 - [Counter Strike 1.6](https://github.com/woahhcrackers/Global-Strike) - port by [crackers](https://github.com/woahhcrackers/Global-Strike)
 - [Counter Strike 2019](https://webstrike.me) - port by [onpeek](https://github.com/onpeek)
 - [Crashout Crew](https://github.com/larpinguser/dotripports/tree/main/CrashoutCrew-WebGL) - port by [x8r](https://github.com/x8rr)
