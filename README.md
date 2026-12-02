@@ -284,7 +284,6 @@
 - [Paint the Town Red](https://github.com/Reeyuki/PttrWebport) - port by [reeyuki](https://github.com/Reeyuki)
 - [Papers, Please](https://github.com/dashiellbenton/ports/tree/main/papersplease) - Ported by [dasher](https://github.com/dashiellbenton)
 - [Patrick’s Parabox](https://github.com/puffrs/patrickparaboxweb) - Ported by [bog](https://github.com/puffrs)
-- [PC Building Simulator](https://third-finding-throughout-martha.trycloudflare.com/)
 - [PEAK](https://github.com/wasmdotrip/Peak-Port) - port by [dasher](https://github.com/dashiellbenton)
 - [Peaks of Yore](https://github.com/web-ports/peaks-of-yore) - port by [bread](https://github.com/genizy)
 - [People Playground](https://github.com/bubbls/ugss/tree/main/people-playground), [original port](https://github.com/genizy/web-port/tree/main/people-playground) - Ported by [98Corbins](https://98.c0rbin.fun/), updated by [bog](https://github.com/puffrs)
