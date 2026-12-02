@@ -127,6 +127,7 @@
 - [Endacopia](https://github.com/linkawaken1979-alt/endacopia-) - port by [unanymouse](https://github.com/unanymousevr)
 - [Fallen Ties](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/fallenties) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [Fallout 2](https://github.com/AlexBoops/Fallout-2-Web) - port by [Eric Larpman](https://github.com/AlexBoops)
+- [Far Sky](https://far-sky-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Fear and Hunger](https://github.com/web-ports/fear-and-hunger) - port by [bread](https://github.com/genizy)
 - [Fear and Hunger 2: Termina](https://github.com/web-ports/fear-and-hunger-2) - port by [bread](https://github.com/genizy)
 - [Fears to Fathom: Home Alone](https://github.com/slqntdevss/FTFHAPort) - Ported by [slqnt](https://github.com/slqntdevss)
@@ -386,6 +387,7 @@
 - [The Deadseat](https://github.com/TheBlehLollipop/The-Deadseat-Webport), [2](https://github.com/genizy/web-port/tree/main/deadseat) - Ported by [Lolipop](https://github.com/TheBlehLollipop)
 - [The Escapists 2](https://github.com/riddddy/Escapists-2-WebGL) - port by [riddy](https://github.com/riddddy)
 - [The Happyhills Homicide 2](https://nawsif.github.io/hhh2/) - port by [zaddy](http://zaddy.ftp.sh)
+- [The Last Monday](https://the-last-monday-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [The Legend of Zelda: Twilight Princess](https://github.com/caribbeansc/dusklight) - port by [Jean Calderon](https://github.com/caribbeansc)
 - [The Man From the Window](https://github.com/genizy/web-port/tree/main/the-man-in-the-window) - Ported by [bread](https://github.com/genizy)
 - [The Man From the Window 2](https://github.com/wasm-rip/the-man-from-the-window-2-web) - port by dude
@@ -423,6 +425,7 @@
 - [Who's Your Daddy?](https://github.com/Reeyuki/daddygame), [2](https://github.com/web-ports/daddygame) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Witch's Heart](https://github.com/genizy/web-port/tree/main/witch-heart) - port by [bread](https://github.com/genizy)
 - [Wizards in Shorts](https://github.com/Reeyuki/WizardsInShorts) - port by [reeyuki](https://reeyuki.neocities.org/)
+- [Wobble Dogs](https://github.com/Reeyuki/WobbleDogsWebport) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Worldbox](https://gitlab.com/Shindo957-Official/worldfox) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Xash3D](https://github.com/btarg/Xash3D-Emscripten) - port by mittorn
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
