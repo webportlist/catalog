@@ -102,6 +102,7 @@
 - [Dealers Life](https://github.com/Reeyuki/dealers-life-webport/tree/main/1) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Dealers Life 2](https://github.com/Reeyuki/dealers-life-webport/tree/main/2) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Deltarune](https://github.com/Mollomm1/test) - port by [Mollomm1](https://github.com/Mollomm1)
+- [Deltarune Yellow](https://deltarune-yellow-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Dewdrop Dynasty](https://github.com/obsidian-ports/Dewdrop-Dynasty) - Port by [Nebelung](https://github.com/Nebelung-Dev) for [Obsidian Ports](https://github.com/obsidian-ports)
 - [Diablo](https://github.com/JohnImril/diablo_web)
 - [Dice a Million](https://github.com/NotRexed/Unblocked-Games/tree/main/diceamillion) - port by [NotRexed](https://github.com/NotRexed)
