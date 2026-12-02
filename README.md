@@ -342,6 +342,7 @@
 - [Smash Hit](https://github.com/dudeluther/smash-hit-port) - port by [dudeluther](https://github.com/dudeluther)
 - [SNAPTIC](https://github.com/degloved-net/snaptic-web) - port by [Cirsius](https://github.com/Cirsius)
 - [Something](https://github.com/gays-studio/something-web), [2](https://github.com/googoogoob/SomethingWebPort), [3](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/actual-something) - ported by [aj](https://github.com/ajtabjs)
+- [Sonic Adventure](https://nostaligafun.pages.dev/games/games-accualy/DC/SonicAdventure_Data/index.html) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Sonic CD](https://github.com/TWS2401/Sonic-CD-WASM) - port by [TWS2401](https://github.com/TWS2401)
 - [Sonic Generations](https://sonicgens2011.t4ctica1yt.workers.dev/) - port by [T4ctica1](https://github.com/T4ctica1YT)
 - [Sonic Mania](https://github.com/VinMannie/SonicManiaWeb) - ported by [VinMannie](https://github.com/VinMannie)
