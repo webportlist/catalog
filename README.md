@@ -376,6 +376,7 @@
 - [Superflight](https://github.com/squidward5/superflight-webport) - port by [zay](https://github.com/squidward5)
 - [T Cubed](https://github.com/web-ports/baldi-mods/tree/main/t3), [2](https://github.com/GlaceonFan77/T-Cubed-Web) - ported by [bog](https://github.com/puffrs)
 - [Taiko no Tatsujin](https://cjdgrevival.com/)
+- [TCG Card Shop Simulator](https://github.com/IordBeerus/TGC-CARD-GAME) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Team Fortress 2](https://tf2.riddy.workers.dev/) - port by [riddy](https://github.com/riddddy)
 - [Terraria](https://github.com/MercuryWorkshop/terraria-wasm), [2](https://github.com/web-ports/terraria) - ported by [Mercury Workshop](https://github.com/MercuryWorkshop), modified by [bread](https://github.com/genizy)
 - [That's Not My Neighbor](https://github.com/genizy/web-port/tree/main/thats-not-my-neighbor) - Ported by [bread](https://github.com/genizy)
