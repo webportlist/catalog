@@ -301,6 +301,7 @@
 - [POSTAL](https://github.com/leahanderson1/POSTAL-WASM) - port by [Leah Anderson](https://github.com/leahanderson1)
 - [Power Hover](https://github.com/web-ports/power-hover) - port by [bread](https://github.com/genizy)
 - [Pretend It's Not There](https://github.com/slqntdevss/PINTPort) - port by [slant](https://github.com/slqntdevss)
+- [Primal Planet](https://github.com/obsidian-ports/Primal-Planet) - Port by [Nebelung](https://github.com/Nebelung-Dev) for [Obsidian Ports](https://github.com/obsidian-ports)
 - [Psychopomp](https://github.com/z4laxis/PsychopompWebport) - port by [zalaxis](https://github.com/z4laxis)
 - [Quake](https://github.com/GMH-Code/Qwasm) - port by [GMH-Code](https://github.com/GMH-Code)
 - [Quake 2](https://github.com/GMH-Code/Qwasm2) - port by [GMH-Code](https://github.com/GMH-Code)
@@ -430,7 +431,7 @@
 - [Xash3D](https://github.com/btarg/Xash3D-Emscripten) - port by mittorn
 - [Yesterday's Meat](https://github.com/SoupcanUBG/Yesterdays-Meat) - port by [Soupcan](https://github.com/SoupcanUBG)
 - [You Want Half a Mounds Bar](https://github.com/wasm-rip/You-Want-Half-A-Mounds-Bar-Web) - port by dude
-- [Your Only Move is Hustle](https://github.com/web-ports/yomi-hustle) - port by [bog](https://github.com/puffrs)
+- [Your Only Move Is HUSTLE](https://github.com/obsidian-ports/Your-Only-Move-Is-HUSTLE), [2 (v0.13.0)](https://github.com/web-ports/yomi-hustle) - Port by [Nebelung](https://github.com/Nebelung-Dev) for [Obsidian Ports](https://github.com/obsidian-ports)
 - [Your Painting, Sir](https://nawsif.github.io/ypsrip/) - port by [ThatGuyGamer](https://discord.com/users/1193409847710994525)
 - [Youtubers Life OMG!](https://github.com/Reeyuki/ytlifeomg) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Yume Nikki](https://github.com/genizy/web-port/tree/main/yume-nikki) - Ported by [bread](https://github.com/genizy)
