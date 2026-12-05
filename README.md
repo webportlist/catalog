@@ -208,6 +208,7 @@
 - [How to Fish](https://github.com/NotRexed/HowToFishPort) - port by [NotRexed](https://github.com/NotRexed)
 - [HYDROGEN](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/hydrogen) - port by [BestSpark687090](https://github.com/BestSpark687090)
 - [I Spoke to God](https://github.com/degloved-net/i-spoke-to-god) - port by [gurtmuncher](https://github.com/gurtmuncher)
+- [I.RULE](https://github.com/spawndotenter/I.RULE-webport) - port by [Spawndotenter](https://github.com/spawndotenter?tab=repositories)
 - [Icebound 2](https://github.com/Reeyuki/IceBound2Webport) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [In Stars and Time](https://github.com/web-ports/in-stars-and-time), [2](https://github.com/Reeyuki/InStarsAndTime) - port by [bread](https://github.com/genizy), second link [reeyuki](https://reeyuki.neocities.org/)
 - [Inscryption](https://github.com/Reeyuki/InscryptionWebport) - port by [reeyuki](https://reeyuki.neocities.org/)
