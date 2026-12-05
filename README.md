@@ -322,6 +322,7 @@
 - [Rigs of Rods](https://github.com/Down1oads/rorweb) - port by [down1oads](https://github.com/Down1oads)
 - [Rimworld](https://github.com/SomeRandomFella/portsandrips/tree/master/rimworld) - port by  [sexyplankton](https://github.com/SomeRandomFella)
 - [ROAM0120.exe](https://github.com/web-ports/roam0120) - port by [bread](https://github.com/genizy)
+- [Roblox](https://webblox.sillyprootsoda.com/), [src](https://github.com/x8rr/webblox-built) - port by [q8j](https://github.com/q8j-dev), [NotRexed](https://github.com/NotRexed), bog, [crackers](https://github.com/woahhcrackers)
 - [Rocket League](https://github.com/squidward5/rl-webport) - port by [zay](https://github.com/squidward5)
 - [ROUNDS](https://github.com/Nawsif/host/tree/main/ROUNDS) - port by [zaddy](http://zaddy.ftp.sh)
 - [Saihate Station](https://github.com/web-ports/saihate-station) - port by [bread](https://github.com/genizy)
