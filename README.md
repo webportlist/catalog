@@ -209,7 +209,7 @@
 - [Helltaker](https://github.com/larpinguser/Helltaker-Web/tree/main/helltakerweb), [2](https://github.com/reeyuki/Helltaker-Webport) - port by [shayder](https://github.com/larpinguser), [reeyuki](https://reeyuki.neocities.org)
 - [Hill Climb Racing](https://github.com/NotRexed/HillClimbRacingPort) - port by [NotRexed](https://github.com/NotRexed)
 - [Hollow Knight](https://github.com/aukak/hollow-knight), [2](https://github.com/NOTAHACKER9999/Hollow-Knight-Port) - port by [bog](https://github.com/puffrs)
-- [Hollow Knight: Silksong](https://github.com/web-ports/hollow-knight-silksong)
+- [Hollow Knight: Silksong](https://github.com/30nnguyen/silksong-webport)
 - [Horse Magnifier](https://github.com/AlexBoops/horse-magnifier-port) - port by [Pixel](https://github.com/pixelkat5)
 - [Horsey Game](https://github.com/woahhcrackers/HorseyGameWeb) - Ported by [Crackers](https://github.com/woahhcrackers/GTA3Web)
 - [Hotline Miami](https://github.com/genizy/web-port/tree/main/hotline-miami) - Ported by [98Corbins](https://98.c0rbin.fun/)
