@@ -405,6 +405,7 @@
 - [The Binding of Isaac: Rebirth](https://github.com/ajtabjs/wl-ports2/tree/main/boi-rebirth) - port by [aj](https://github.com/ajtabjs)
 - [The Binding of Isaac: Repentance](https://github.com/chiikabu/the-browsing-of-isaac) - port by [chiikabu](https://github.com/chiikabu)
 - [The Choicer Voicer](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/ChoicerVoicer) - port by [Musashi](https://github.com/SnakierdoorCode)
+- [The Closing Shift](https://github.com/IordBeerus/The-Closing-Shift-Webport) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [The Deadseat](https://github.com/TheBlehLollipop/The-Deadseat-Webport), [2](https://github.com/genizy/web-port/tree/main/deadseat) - Ported by [Lolipop](https://github.com/TheBlehLollipop)
 - [The Escapists 2](https://github.com/riddddy/Escapists-2-WebGL) - port by [riddy](https://github.com/riddddy)
 - [The Happyhills Homicide 2](https://nawsif.github.io/hhh2/) - port by [zaddy](http://zaddy.ftp.sh)
