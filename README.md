@@ -117,7 +117,7 @@
 - [Domino Sandbox](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/DOMINOGAME) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [Do NOT Take This Cat Home](https://github.com/genizy/web-port/tree/main/donottakethiscathome) - Ported by [bread](https://github.com/genizy)
 - [Doki Doki Literature Club](https://github.com/EmeraldGreenR/EmeraldGreenR.github.io) - Ported by [EmeraldGreenR](https://github.com/EmeraldGreenR/)? 
-- [Doki Doki Literature Club Plus!](https://selenite.cc/resources/semag/ddlcplus/index.html) - port by [sky](https://github.com/skysthelimitt)
+- [Doki Doki Literature Club Plus!](https://github.com/AlexBoops/ddlc-plus-port/tree/main), [2](https://selenite.cc/resources/semag/ddlcplus/index.html) - port by [Eric Larpman](https://github.com/AlexBoops), [sky](https://github.com/skysthelimitt)
 - [Don't Bite Me Bro](https://github.com/usheje883-maker/Dont-Bite-Me-Bro-Web) - port by [ThatWirdGuy2](https://github.com/usheje883-maker)
 - [Don't Sleep With The Fishes](https://github.com/AlexBoops/DSWTF-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Don't Starve Together](https://github.com/longurara/DontStarveWasm) - port by [Long](https://github.com/longurara/)
