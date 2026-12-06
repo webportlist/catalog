@@ -381,6 +381,7 @@
 - [Super Blood Hockey](https://github.com/AgentCube/super-blood-hockey-wasm) - port by [AgentCube](https://github.com/AgentCube)
 - [Super Choppy Orc](https://github.com/gays-studio/super-choppy-orc) - port by [aj](https://github.com/ajtabjs)
 - [SUPERHOT](https://github.com/teaserlua/SuperHot-WebPort/tree/main) - port by [teaser.lua](https://github.com/teaserlua)
+- [Superliminal](https://superliminal.zaddy.space/) - port by [zaddy](http://zaddy.ftp.sh)
 - [Super Mario 64 FPS](https://github.com/gays-studio/sm64fps-port), [2](https://github.com/thecheetoman/smfps) - ported by [aj](https://github.com/ajtabjs)
 - [Super Mario Bros. Remastered](https://github.com/bubbls/ports/blob/main/smb-remastered) - port by [bubbls](https://github.com/bubbls)
 - [Super Mario Galaxy](https://github.com/T4ctica1YT/SMGwebport) - Ported by [T4ctica1](https://github.com/T4ctica1YT)
