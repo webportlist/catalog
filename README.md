@@ -303,6 +303,7 @@
 - [Phineas and Ferb in the Transport-inators of Doooom](https://stelight.games/play/webports/stellite.games/stellite/doom/index.html) - Ported by [EndlessVortex](https://github.com/MovByte)
 - [Piffle](https://github.com/c00lkiddtech/piffle-web/tree/main) - port by [c00lkiddtech](https://github.com/c00lkiddtech)
 - [Pikmin](https://truffled.lol/games/pikmin/index.html) - Ported by [Pikmin Native](https://x.com/PikminNative)
+- [Pixel Gun 3D](https://github.com/AlexBoops/Pixel-Gun-3D-Port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Pizza Tower](https://github.com/genizy/web-port/tree/main/pizza-tower) - Ported by [burnedpopcorn](https://github.com/burnedpopcorn)
 - [Plague Inc: Evolved](https://github.com/Reeyuki/PlagueIncEvolved) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port) - port by [aj](https://github.com/ajtabjs)
