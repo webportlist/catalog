@@ -77,6 +77,7 @@
 - [Celeste](https://github.com/MercuryWorkshop/celeste-wasm), [2](https://github.com/web-ports/celeste) - port by [Mercury Workshop](https://github.com/MercuryWorkshop), modified by [bread](https://github.com/genizy)
 - [Celeste 3D](https://github.com/gays-studio/celeste3d) - port by [aj](https://github.com/ajtabjs)
 - [Celeste 64](https://github.com/MercuryWorkshop/Celeste64) - port by [Mercury Workshop](https://github.com/MercuryWorkshop)
+- [Cemu (Wii U Emulator)](https://github.com/longurara/Cemu_WebAssembly) - port by [Long](https://github.com/longurara/)
 - [Chain-Chillas](https://github.com/Camzzz-vrgt/chain-chillas-web) - port by [Camzzz](https://github.com/Camzzz-vrgt)
 - [Chasing Tails ~A Promise in the Snow~ ](https://github.com/gays-studio/chasingtails) - port by [aj](https://github.com/ajtabjs)
 - [Cheese Rollers](https://github.com/SomeRandomFella/portsandrips/tree/master/CheeseRollingWeb) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
