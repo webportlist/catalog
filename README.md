@@ -449,6 +449,7 @@
 - [VVVVVV](https://stelight.games/play/webports/stellite.games/stellite/vvvvvv/) - Ported by [EndlessVortex](https://github.com/MovByte)
 - [We Become Who We Behold](https://nostaligafun.pages.dev/games/games-accualy/OTHER/We%20Become%20Who%20We%20Behold/res.xc.com/main/play/30133/)
 - [Webfishing](https://github.com/genizy/web-port/tree/main/web-fishing) - Ported by [bread](https://github.com/genizy), [bog](https://github.com/puffrs) & [98Corbins](https://98.c0rbin.fun/)
+- [Where's My Water](https://github.com/phaymq/wheresmywater-webport) - port by [swabbed](https://github.com/phaymq)
 - [while True: learn()](https://github.com/dashiellbenton/ports/tree/main/while-true-learn) - port by [dasher](https://github.com/dashiellbenton)
 - [White Knuckle](https://whiteknuckle-webport.pages.dev/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Who's Your Daddy?](https://github.com/Reeyuki/daddygame), [2](https://github.com/web-ports/daddygame) - port by [reeyuki](https://reeyuki.neocities.org/)
