@@ -330,6 +330,7 @@
 - [Ravenfield](https://nostaligafun.pages.dev/games/games-accualy/OTHER/Ravenfield_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [R.E.P.O](https://github.com/genizy/web-port/tree/main/repo), [2](https://github.com/Vanta-git/reo) - Ported by [98Corbins](https://98.c0rbin.fun/)
 - [Rhythia](https://github.com/3cfl/rhythia-web-port), [2](https://tinklegames.github.io/rhythia-web/) - port by [apollo](https://github.com/3cfl)
+- [Rider](https://github.com/ajtabjs/webrider)
 - [Rigs of Rods](https://github.com/Down1oads/rorweb) - port by [down1oads](https://github.com/Down1oads)
 - [Rimworld](https://github.com/SomeRandomFella/portsandrips/tree/master/rimworld) - port by  [sexyplankton](https://github.com/SomeRandomFella)
 - [ROAM0120.exe](https://github.com/web-ports/roam0120) - port by [bread](https://github.com/genizy)
