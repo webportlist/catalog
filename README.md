@@ -338,6 +338,7 @@
 - [Rocket League](https://github.com/squidward5/rl-webport) - port by [zay](https://github.com/squidward5)
 - [ROUNDS](https://github.com/Nawsif/host/tree/main/ROUNDS) - port by [zaddy](http://zaddy.ftp.sh)
 - [Saihate Station](https://github.com/web-ports/saihate-station) - port by [bread](https://github.com/genizy)
+- [Sakura Hime](https://github.com/ajtabjs/friendly-umbrella/tree/main/skhime) - port by [aj](https://github.com/ajtabjs)
 - [Sally Face](https://github.com/web-ports/sally-face) - port by [bread](https://github.com/genizy)
 - [Schoolboy Runaway](https://github.com/genizy/web-port/tree/main/schoolboy-runaway) - port by [bread](https://github.com/genizy)
 - [Scoutdingo](https://github.com/web-ports/scoutdingo) - port by [burnedpopcorn](https://github.com/burnedpopcorn)
