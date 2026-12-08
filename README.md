@@ -131,6 +131,7 @@
 - [Dude, Stop](https://github.com/dashiellbenton/ports/tree/main/dudestop) - Ported by [dasher](https://github.com/dashiellbenton)
 - [Dumb Ways to Die (v1.6)](https://github.com/web-ports/dumb-ways-to-die) - port by [bread](https://github.com/genizy)
 - [Eat The Rich](slqntdevss/EatTheRichPort) - port by [slqnt](https://github.com/slqntdevss)
+- [Eden] [QT](https://eden-qt.t4ctica1yt.workers.dev/), [CLI](https://eden-cli.t4ctica1yt.workers.dev/) - port by [T4ctica1](https://github.com/T4ctica1YT)
 - [Egg Fried Rice](https://github.com/slqntdevss/EggFriedRicePort) - port by [slqnt](https://github.com/slqntdevss)
 - [Endacopia](https://github.com/linkawaken1979-alt/endacopia-) - port by [unanymouse](https://github.com/unanymousevr)
 - [Fallen Ties](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/fallenties) - port by [Musashi](https://github.com/SnakierdoorCode)
