@@ -63,6 +63,7 @@
 - [Bonerooms](https://github.com/Down1oads/BonerWeb) - port by [down1oads](https://github.com/Down1oads)
 - [Bowerwhelm](https://github.com/slqntdevss/BowerwhelmPort) - port by [slqnt](https://github.com/slqntdevss)
 - [Brawlhalla](https://truffled.lol/games/brawlhalla/index.html) - Ported by [bog](https://github.com/puffrs)
+- [Brick Rigs](https://github.com/dudeluther/brickrigsport) - port by [dudeluther](https://github.com/dudeluther)
 - [Brotato](https://github.com/degloved-net/brotato-web), [2](https://github.com/BlueGameMC/BrotatoWeb), [3](https://github.com/gays-studio/brotato-webport/) - ported by [Cirsius](https://github.com/Cirsius)
 - [Buckshot Roulette](https://github.com/genizy/web-port/tree/main/buckshot-roulette), [2](https://github.com/Stratus-Games/Buckshot-NEWEST-Port) - Ported by [bread](https://github.com/genizy), latest ver by glitch
 - [Bus Derby](http://busderby.zaddy.space/) - port by [zaddy](http://zaddy.ftp.sh)
