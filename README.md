@@ -274,6 +274,7 @@
 - [Mouthwashing](https://github.com/3cfl/mouthwashing-webport) - port by [apollo](https://github.com/3cfl)
 - [Mr. President!](https://github.com/Down1oads/mrport) - port by [down1oads](https://github.com/Down1oads)
 - [Muddy Heights](https://github.com/gabadagabadgoo/morbidy-obese-chickens) - port by [fard.exe](https://github.com/gabadagabadgoo)
+- [Muddy Heights 2](https://github.com/gabadagabadgoo/muddy-heights-2-first-release/tree/main) - port by [fard.exe](https://github.com/gabadagabadgoo)
 - [My Baby Talking Hippo](https://github.com/web-ports/talking-hippo) - port by [bread](https://github.com/genizy)
 - [My Dictator Stalin Can't Be This Cute ?!](https://github.com/degloved-net/stalin-yuri-web) - port by [cirsius](https://github.com/cirsius)
 - [My Femboy Roommate](http://github.com/gays-studio/mfr-webport), [2](https://github.com/Cute-Orange-Cat/MFR/tree/main) - ported by [aj](https://github.com/ajtabjs)
