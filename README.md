@@ -428,6 +428,7 @@
 - [The Man From the Window 2](https://github.com/wasm-rip/the-man-from-the-window-2-web) - port by dude
 - [The Math Is Leaking](https://github.com/reeyuki/themathisleaking) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [The Message From Deep Space](https://github.com/dashiellbenton/ports/tree/main/tmfds) - port by [dasher](https://github.com/dashiellbenton)
+- [The Murder of Sonic the Hedgehog](https://github.com/IordBeerus/The-Murder-of-Sonic-the-Hedgehog-Port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [The Simpsons: Hit & Run](https://shar-wasm.cjoseph.workers.dev/?skipmovie)
 - [The Stanley Parable: Ultra Deluxe](https://github.com/3cfl/stanley-parable-ud-webport) - port by [apollo](https://github.com/3cfl)
 - [There is No Game: Wrong Dimension](https://github.com/dashiellbenton/ports-data/tree/main/ting-wd) - port by [dasher](https://github.com/dashiellbenton)
