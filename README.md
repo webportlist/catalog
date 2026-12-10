@@ -284,6 +284,7 @@
 - [Need for Speed Most Wanted](https://nfsmw-port-2-web.netlify.app/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Needy Streamer Overload](https://github.com/web-ports/needy-streamer-overload) - port by [edurocks](https://edurocks.org)
 - [New Super Mario Bros. Wii](https://github.com/teaserlua/nsmbw-web-port) - port by [teaser.lua](https://github.com/teaserlua)
+- [Nidhogg](https://github.com/Nawsif/nidhogg-port) - port by [zaddy](http://zaddy.ftp.sh)
 - [Night in the Woods](https://github.com/reeyuki/NightInTheWoods/) - port by [reeyuki](https://reeyuki.neocities.org)
 - [Night of the Consumers](https://github.com/linkawaken1979-alt/night-of-the-consumers-web-port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [No, I'm Not a Human](https://github.com/mynamescrax/gamesforaetheris/tree/main/ninah) - port by [crax](https://github.com/mynamescrax)
