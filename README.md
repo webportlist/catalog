@@ -45,7 +45,7 @@
 - [Battle Cats](https://github.com/AlexBoops/battle-cats-port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Bat to Bed Demo](https://github.com/gays-studio/BatToBed-DEMO-webport) - port by [aj](https://github.com/ajtabjs)
 - [Bat to the Heavens](https://github.com/gays-studio/bat-to-the-heavens) - port by [aj](https://github.com/ajtabjs)
-- [Beach Buggy Racing](https://github.com/phaymq/beachbuggyracing-webport) - port by [swabbed](https://github.com/phaymq)
+- [Beach Buggy Racing](https://github.com/phaymq/BBR1-webport) - port by [swabbed](https://github.com/phaymq)
 - [BeamNG.drive](https://gjejma-beamng.static.hf.space/index.html) - port by [hardworkingshrimps](https://discord.com/users/1401307783516655820)
 - [Beat Banger](https://github.com/ajtabjs/bbport) - port by [aj](https://github.com/ajtabjs)
 - [Beat Block](https://github.com/SomeRandomFella/portsandrips/tree/master/blockblast-port) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
