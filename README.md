@@ -282,6 +282,7 @@
 - [My Femboy Roommate](http://github.com/gays-studio/mfr-webport), [2](https://github.com/Cute-Orange-Cat/MFR/tree/main) - ported by [aj](https://github.com/ajtabjs)
 - [My Singing Monsters](https://github.com/Nawsif/msm) - port by [zaddy](http://zaddy.ftp.sh)
 - [My Summer Car](https://github.com/Down1oads/MSCWEB) - port by [down1oads](https://github.com/Down1oads)
+- [NBA Live 2000](https://github.com/scammerdad/nba-live-2000-n64-decomp)
 - [Need for Speed Most Wanted](https://nfsmw-port-2-web.netlify.app/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Needy Streamer Overload](https://github.com/web-ports/needy-streamer-overload) - port by [edurocks](https://edurocks.org)
 - [New Super Mario Bros. Wii](https://github.com/teaserlua/nsmbw-web-port) - port by [teaser.lua](https://github.com/teaserlua)
