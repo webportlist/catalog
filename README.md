@@ -181,6 +181,7 @@
 - [Gamble with Your Friends](https://github.com/Camzzz-vrgt/gamble-with-your-friends-web/tree/main/game) - port by [Camzzz](https://github.com/Camzzz-vrgt)
 - [Gambonanza](https://github.com/AlexBoops/Gambonanza-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Gang Beasts](https://github.com/jmhq20120212-cmd/GangBeast-WebPort) - port by [teaser.lua](https://github.com/teaserlua)
+- [Garfield Kart](https://github.com/prismarinecomplexity/Garfield-Kart-Web-Port) - port by [prismarine](https://github.com/prismarinecomplexity)
 - [Garten of Banban](https://github.com/web-ports/garten-of-banban) - port by [bread](https://github.com/genizy)
 - [Genital Jousting](https://github.com/degloved-net/genital-jousting) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [Geometry Dash](https://github.com/AlexBoops/geometry-dash-webport) - port by [bog/aukauk](https://github.com/aukauk)
