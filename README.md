@@ -311,7 +311,7 @@
 - [Perfect Cream](https://nostaligafun.pages.dev/games/games-accualy/ANDROID/PerfectCream_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Pet the Cat](https://github.com/web-ports/pet-the-cat) - port by [bread](https://github.com/genizy)
 - [Phineas and Ferb in the Transport-inators of Doooom](https://stelight.games/play/webports/stellite.games/stellite/doom/index.html) - Ported by [EndlessVortex](https://github.com/MovByte)
-- [Piffle](https://github.com/c00lkiddtech/piffle-web/tree/main) - port by [c00lkiddtech](https://github.com/c00lkiddtech)
+- [Piffle](https://github.com/IordBeerus/Piffle-Webport) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Pikmin](https://truffled.lol/games/pikmin/index.html) - Ported by [Pikmin Native](https://x.com/PikminNative)
 - [Pixel Gun 3D](https://github.com/AlexBoops/Pixel-Gun-3D-Port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Pizza Tower](https://github.com/genizy/web-port/tree/main/pizza-tower) - Ported by [burnedpopcorn](https://github.com/burnedpopcorn)
