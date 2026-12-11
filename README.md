@@ -320,7 +320,7 @@
 - [Pixel Gun 3D](https://github.com/AlexBoops/Pixel-Gun-3D-Port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Pizza Tower](https://github.com/genizy/web-port/tree/main/pizza-tower) - Ported by [burnedpopcorn](https://github.com/burnedpopcorn)
 - [Plague Inc: Evolved](https://github.com/Reeyuki/PlagueIncEvolved) - port by [reeyuki](https://reeyuki.neocities.org/)
-- [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port) - port by [aj](https://github.com/ajtabjs)
+- [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port), [3](https://github.com/dahahe1/pvz-fusion) - port by [aj](https://github.com/ajtabjs)
 - [Plants vs Zombies: GOTY Edition](https://github.com/wszqkzqk/PvZ-Portable), [2](https://github.com/web-ports/pvz), [3](https://github.com/ajtabjs/pvzdeploy) - ported by [Zhou Qiankang](https://github.com/wszqkzqk)
 - [Please, Don't Touch Anything 3D](https://github.com/3cfl/pdta3d-webport) - port by [apollo](https://github.com/3cfl)
 - [Poppy Playtime: Chapter 4](https://ppch4-private.theblehlollipop.workers.dev/?k=46f0ef13ccf93518195237e99819a134d719b80eae188c9c) - port by [Lolipop](https://github.com/TheBlehLollipop)
