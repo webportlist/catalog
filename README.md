@@ -291,6 +291,7 @@
 - [Mindustry](https://github.com/khoichon/mindustry-web/), [2](https://github.com/duckpr0xy/mindustry-web/) - port by [khoichon](https://github.com/khoichon)
 - [Minecraft Rust 26.3](https://github.com/OnyxSoul-1/Horizon-webport) - port by [OnyxSoul](https://github.com/OnyxSoul-1)
 - [Minecraft: Story Mode](https://mcsm-web.pages.dev/) - Ported by [q8j](https://github.com/q8j-dev)
+- [Mini Metroways](https://github.com/AlexBoops/Mini-Metro-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Mini Motorways](https://github.com/AlexBoops/Mini-Motorways-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Minion Rush](https://github.com/ZZ-games/minion-rush) - port by [4sakens](https://github.com/4Sakens)
 - [MiSide](https://github.com/web-ports/miside/), [2](https://github.com/woahhcrackers/MiSideWeb) - ported by [bread](https://github.com/genizy), 2nd link [crackers](https://github.com/woahhcrackers)
