@@ -383,6 +383,7 @@
 - [Sakura Hime](https://github.com/ajtabjs/friendly-umbrella/tree/main/skhime) - port by [aj](https://github.com/ajtabjs)
 - [Sally Face](https://github.com/web-ports/sally-face) - port by [bread](https://github.com/genizy)
 - [Samorost 3](https://github.com/8hrwallah/samorost-3-web) - port by [cat](https://github.com/8hrwallah)
+- [Scampton the Great](https://github.com/ytsodacan/scampton) - port by [SillyProotSoda](https://github.com/ytsodacan)
 - [Schoolboy Runaway](https://github.com/genizy/web-port/tree/main/schoolboy-runaway) - port by [bread](https://github.com/genizy)
 - [Scoutdingo](https://github.com/web-ports/scoutdingo) - port by [burnedpopcorn](https://github.com/burnedpopcorn)
 - [SCP: Containment Breach](https://github.com/larpinguser/q8j) - port by [q8j](https://github.com/q8j-dev)
