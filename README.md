@@ -127,6 +127,7 @@
 - [Digital Logic Simulator](https://github.com/thecheetoman/DLSWebPort)
 - [Dome Keeper](https://github.com/Nawsif/dome-keeper) - port by [zaddy](https://bio.zaddy.space)
 - [Domino Sandbox](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/DOMINOGAME) - port by [Musashi](https://github.com/SnakierdoorCode)
+- [Donald Duck: Goin' Quackers](https://github.com/IordBeerus/Disney-s-Donald-Duck-Goin-Quackers-Webport) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Do NOT Take This Cat Home](https://github.com/genizy/web-port/tree/main/donottakethiscathome) - Ported by [bread](https://github.com/genizy)
 - [Doki Doki Literature Club](https://github.com/EmeraldGreenR/EmeraldGreenR.github.io) - Ported by [EmeraldGreenR](https://github.com/EmeraldGreenR/)? 
 - [Doki Doki Literature Club Plus!](https://github.com/AlexBoops/ddlc-plus-port/tree/main), [2](https://selenite.cc/resources/semag/ddlcplus/index.html) - port by [Eric Larpman](https://github.com/AlexBoops), [sky](https://github.com/skysthelimitt)
@@ -336,6 +337,7 @@
 - [Papers, Please](https://github.com/dashiellbenton/ports/tree/main/papersplease) - Ported by [dasher](https://github.com/dashiellbenton)
 - [PaRappa the Rapper 2](https://github.com/woahhcrackers/PaRappa2Web/) - port by [crackers](https://github.com/woahhcrackers)
 - [Patrick’s Parabox](https://github.com/puffrs/patrickparaboxweb) - Ported by [bog](https://github.com/puffrs)
+- [Pawshot](https://github.com/IordBeerus/Pawshot-mod-port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [PEAK](https://github.com/wasmdotrip/Peak-Port) - port by [dasher](https://github.com/dashiellbenton)
 - [Peaks of Yore](https://github.com/web-ports/peaks-of-yore) - port by [bread](https://github.com/genizy)
 - [People Playground](https://github.com/bubbls/ugss/tree/main/people-playground), [original port](https://github.com/genizy/web-port/tree/main/people-playground) - Ported by [98Corbins](https://98.c0rbin.fun/), updated by [bog](https://github.com/puffrs)
