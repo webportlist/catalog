@@ -351,7 +351,7 @@
 - [Pixel Gun 3D](https://github.com/AlexBoops/Pixel-Gun-3D-Port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Pizza Tower](https://github.com/genizy/web-port/tree/main/pizza-tower) - Ported by [burnedpopcorn](https://github.com/burnedpopcorn)
 - [Plague Inc: Evolved](https://github.com/Reeyuki/PlagueIncEvolved) - port by [reeyuki](https://reeyuki.neocities.org/)
-- [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port) - port by [aj](https://github.com/ajtabjs)
+- [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port), [optimized](https://github.com/spawndotenter/PVZF-Port-Optimized) - port by [aj](https://github.com/ajtabjs)
 - [Plants vs Zombies: GOTY Edition](https://github.com/wszqkzqk/PvZ-Portable), [2](https://github.com/web-ports/pvz), [3](https://github.com/ajtabjs/pvzdeploy) - ported by [Zhou Qiankang](https://github.com/wszqkzqk)
 - [Please, Don't Touch Anything 3D](https://github.com/3cfl/pdta3d-webport) - port by [apollo](https://github.com/3cfl)
 - [Pocket Mortys](https://github.com/jillzebo/pocketmortys-web) - port by [jilzebo](https://github.com/jillzebo)
