@@ -213,6 +213,7 @@
 - [Granny 3](https://github.com/mynamescrax/gamesforaetheris/tree/main/granny3) - port by [crax](https://github.com/mynamescrax)
 - [GREYMEAT](https://github.com/Nawsif/greymeatrip) - port by [laswally](https://github.com/Dmmen4411)
 - [GTA 3](https://github.com/woahhcrackers/GTA3Web), [2](https://github.com/larpinguser/HelloWorldScriptBasicFunctionCSharpIsCool/) - port by [crackers](https://github.com/woahhcrackers/GTA3Web)
+- [GTA IV](https://github.com/itzzace/gta4-web)
 - [GTA San Andreas](https://quenq.com/apps/san-andreas/)
 - [GTA V](https://v2.fiveplay.lol/)
 - [GTA Vice City](https://github.com/Lolendor/reVCDOS) - port by the [DOS.Zone team](https://dos.zone/reVCDOS)
