@@ -489,6 +489,7 @@
 - [Toasterball](https://github.com/dashiellbenton/ports/tree/main/toasterball) - port by [dasher](https://github.com/dashiellbenton)
 - [Toilet Time](https://toilet.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Toontown Online](https://github.com/Nickitous/Toontown-Online-HTML-Port-) - port by [Nicko](https://github.com/Nickitous)
+- [Tornado: Research and Rescue](https://github.com/IordBeerus/Tornado-Research-Rescue-port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Totally Accurate Battle Simulator](https://github.com/web-ports/tabs), [2](https://github.com/Reeyuki/Tabs) - port by bread, reeyuki
 - [Traffic Racer](https://github.com/genizy/traffic-racer) - port by [bread](https://github.com/genizy)
 - [Trees Hate You](https://github.com/thirstygithub/fugglelatougin) - port by [thugalicious](https://github.com/thirstygithub)
