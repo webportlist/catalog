@@ -234,6 +234,7 @@
 - [Hello Neighbor Alpha 3](https://github.com/IordBeerus/Hello-Neighbor-Alpha-3-NightTime-Version-Port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Hello Neighbor: Alternate Reality](https://github.com/Hambo198213/Hello-Neighbor-Alternative-Reality-WASM-Port) - port by [Mr. Heffley](https://github.com/Hambo198213)
 - [Hello Neighbor Mods](https://hellowebassembly.pages.dev/?carriers=1) - port by [teaser.lua](https://github.com/teaserlua)
+- [Hello Neighbor: Renovated](https://github.com/Hambo198213/HelloNeighborRenovatedWASM) - port by [Mr. Heffley](https://github.com/Hambo198213)
 - [Helltaker](https://github.com/larpinguser/Helltaker-Web/tree/main/helltakerweb), [2](https://github.com/reeyuki/Helltaker-Webport) - port by [shayder](https://github.com/larpinguser), [reeyuki](https://reeyuki.neocities.org)
 - [Hill Climb Racing](https://github.com/NotRexed/HillClimbRacingPort) - port by [NotRexed](https://github.com/NotRexed)
 - [Hiveswap: Act 1 Demo](https://github.com/phaymq/hiveswap-act1-webport) - port by [swabbed](https://github.com/phaymq)
