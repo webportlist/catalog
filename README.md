@@ -400,6 +400,7 @@
 - [Security Breach Fury's Rage](https://github.com/turg1991/PORTS/tree/main/Security%20Breach%20Fury's%20Rage) - port by [turg1991](https://github.com/turg1991)
 - [Settler's Domain](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/SettlersDomain) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [Sex with Hitler](https://github.com/q-29/swhport-fixed) - port by [aj](https://github.com/ajtabjs), fixed by [q-29](https://github.com/q-29)
+- [Shellshock Live](https://shellshock.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Shift at Midnight](https://github.com/slqntdevss/ShiftAtMidnightPort) - port by [slant](https://github.com/slqntdevss)
 - [Shrek Kart](https://github.com/phaymq/shrek-kart-port) - port by [swabbed](https://github.com/phaymq)
 - [Shrimpio](https://github.com/goodmeals/shrimpio) - port by [bog](https://github.com/puffrs)
