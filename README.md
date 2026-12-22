@@ -80,7 +80,7 @@
 - [Capuchin](https://github.com/aukak/Capuchin) - port by [bog](https://github.com/puffrs)
 - [Carmageddon](https://github.com/Carter54git/dethrace-ported-to-web) - port by [Carter54](https://github.com/Carter54git)
 - [Castle Crashers](https://github.com/web-ports/castle-crashers) - Ported by [Bog](https://github.com/puffrs)
-- [Casualties: Unknown](https://github.com/AlexBoops/casualites-unknown), [Demo](https://github.com/doubleduoYT/CasualtiesUnknown-WebGL/tree/main)
+- [Casualties: Unknown](https://github.com/IordBeerus/casualties-unknown-webport), [2](https://github.com/AlexBoops/casualites-unknown) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Cat Goes Fishing](https://github.com/Reeyuki/CatFish) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [C.A.T.S.](https://cats.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Celeste](https://github.com/MercuryWorkshop/celeste-wasm), [2](https://github.com/web-ports/celeste) - port by [Mercury Workshop](https://github.com/MercuryWorkshop), modified by [bread](https://github.com/genizy)
