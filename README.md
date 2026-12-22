@@ -52,7 +52,7 @@
 - [Beach Buggy Racing 2](https://bbr2.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [BeamNG.drive](https://gjejma-beamng.static.hf.space/index.html) - port by [hardworkingshrimps](https://discord.com/users/1401307783516655820)
 - [Beat Banger](https://github.com/ajtabjs/bbport) - port by [aj](https://github.com/ajtabjs)
-- [Beat Block](https://github.com/SomeRandomFella/portsandrips/tree/master/blockblast-port) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
+- [Beat Block](https://github.com/SomeRandomFella/portsandrips/tree/master/blockblast-port), [2](https://github.com/phaymq/beatblock-webport) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
 - [Before Close](https://github.com/xxuep/before-close-webport) - port by [doof](https://github.com/xxuep)
 - [Bendy and The Ink Machine](https://github.com/woahhcrackers/BATIMWeb) - port by [crackers](https://github.com/woahhcrackers)
 - [BERGENTRUCK 201x](https://github.com/genizy/web-port/tree/main/bergentruck) - Ported by [bread](https://github.com/genizy)
