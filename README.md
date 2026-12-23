@@ -277,6 +277,7 @@
 - [Leaf Blower Revolution - Idle Game](https://github.com/mtnskye/LeafBlowerRevolutionWebPort) - port by [mtnskye](https://github.com/mtnskye)
 - [Leaf It Alone](https://github.com/Nawsif/leafitalone) - port by [zaddy](https://bio.zaddy.space)
 - [LEGOLAND (1999)](https://github.com/facundosterzerforino/legoland-port) - port by [facundosterzerforino](https://github.com/facundosterzerforino)
+- [LEGO Ninjago: Rise of the Snakes](https://github.com/4Sakens/rise-of-the-snakes) - port by [4sakens](https://github.com/4Sakens)
 - [Leo's Fortune](https://github.com/8hrwallah/leo-s-fortune) - port by [cat](https://github.com/8hrwallah)
 - [Let Me Inside](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/LetMeInside) - port by [Musashi](https://github.com/SnakierdoorCode)
 - [Lethal Ape](https://github.com/web-ports/lethal-ape) - port by [98Corbins](https://98.c0rbin.fun/)
