@@ -237,6 +237,7 @@
 - [Hello Neighbor Mods](https://hellowebassembly.pages.dev/?carriers=1) - port by [teaser.lua](https://github.com/teaserlua)
 - [Hello Neighbor: Renovated](https://github.com/Hambo198213/HelloNeighborRenovatedWASM) - port by [Mr. Heffley](https://github.com/Hambo198213)
 - [Helltaker](https://github.com/larpinguser/Helltaker-Web/tree/main/helltakerweb), [2](https://github.com/reeyuki/Helltaker-Webport) - port by [shayder](https://github.com/larpinguser), [reeyuki](https://reeyuki.neocities.org)
+- [Here Comes The Cats](https://github.com/ytsodacan/here-come-the-cats-web) - port by [SillyProotSoda](https://github.com/ytsodacan)
 - [Hill Climb Racing](https://github.com/NotRexed/HillClimbRacingPort) - port by [NotRexed](https://github.com/NotRexed)
 - [Hiveswap: Act 1 Demo](https://github.com/phaymq/hiveswap-act1-webport) - port by [swabbed](https://github.com/phaymq)
 - [Hollow Knight](https://github.com/aukak/hollow-knight), [2](https://github.com/NOTAHACKER9999/Hollow-Knight-Port) - port by [bog](https://github.com/puffrs)
