@@ -301,7 +301,7 @@
 - [Milk outside a bag of milk outside a bag of milk](https://github.com/web-ports/milk-bag-games/tree/main/outside) - ported by [sky](https://github.com/skysthelimitt)
 - [Mimic Party](https://nawsif.github.io/html/mimicparty) - port by [zaddy](https://bio.zaddy.space)
 - [Mindustry](https://github.com/khoichon/mindustry-web/), [2](https://github.com/duckpr0xy/mindustry-web/) - port by [khoichon](https://github.com/khoichon)
-- [Minecraft Rust 26.3](https://github.com/OnyxSoul-1/Horizon-webport) - port by [OnyxSoul](https://github.com/OnyxSoul-1)
+- [Minecraft 26.3](https://github.com/emr09-cmd/Minecraft-webport), [Rust 26.3](https://github.com/OnyxSoul-1/Horizon-webport) - port by [emr09](https://github.com/emr09-cmd), [OnyxSoul](https://github.com/OnyxSoul-1)
 - [Minecraft: Story Mode](https://mcsm-web.pages.dev/) - Ported by [q8j](https://github.com/q8j-dev)
 - [Mini Metroways](https://github.com/AlexBoops/Mini-Metro-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Mini Motorways](https://github.com/AlexBoops/Mini-Motorways-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
