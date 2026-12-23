@@ -5,6 +5,7 @@
 - [20 Minutes Till Dawn](https://github.com/web-ports/20-minutes) - port by bog and rah
 - [60 Seconds!](https://github.com/usheje883-maker/60-Seconds-Webport) - port by [ThatWirdGuy](https://github.com/usheje883-maker)
 - [A Bite at Freddy's](https://github.com/freebuisness/assets/tree/main/258) - port by [bread](https://github.com/genizy)
+- [Abo Khashem](https://github.com/8hrwallah/abo-khashem) - port by [cat](https://github.com/8hrwallah)
 - [A Dance of Fire and Ice](https://github.com/Nawsif/host/tree/main/ADOFAI) - port by [zaddy](https://bio.zaddy.space)
 - [A Difficult Game About Climbing](https://github.com/web-ports/adgac) - port by [bread](https://github.com/genizy)
 - [A Game About Digging A Hole](https://gameaboutdigging.pages.dev/) - port by [teaser.lua](https://github.com/teaserlua)
