@@ -289,6 +289,7 @@
 - [Lethal Ape](https://github.com/web-ports/lethal-ape) - port by [98Corbins](https://98.c0rbin.fun/)
 - [Limbo](https://truffled.lol/games/limbo/index.html) - Ported by [Bog](https://github.com/puffrs)
 - [Liminal Rush](https://github.com/ChugaL/liminal_rush) - port by [WeOneGuy](https://github.com/8x22b)
+- [Little Nightmares II](https://github.com/8hrwallah/little-nightmares-2) - port by [cat](https://github.com/8hrwallah)
 - [Lobotomy Corporation](https://github.com/Reeyuki/lobcorp) - port by [reeyuki](https://reeyuki.neocities.org)
 - [Look Outside](https://github.com/web-ports/look-outside) - port by [bread](https://github.com/genizy)
 - [Luigi's Mansion (GameCube)](https://nostaligafun.pages.dev/games/games-accualy/GC/LuigisMansion_Data/index.html), [2](https://github.com/alexboops/lmrip) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
