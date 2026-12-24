@@ -92,6 +92,7 @@
 - [Chain-Chillas](https://github.com/Camzzz-vrgt/chain-chillas-web) - port by [Camzzz](https://github.com/Camzzz-vrgt)
 - [Chasing Tails ~A Promise in the Snow~ ](https://github.com/gays-studio/chasingtails) - port by [aj](https://github.com/ajtabjs)
 - [Cheese Rollers](https://github.com/SomeRandomFella/portsandrips/tree/master/CheeseRollingWeb) - port by [sexyplankton/SomeRandomFella](https://github.com/SomeRandomFella)
+- [Chiki's Chase](https://github.com/gays-studio/chikis-chase) - port by [aj](https://github.com/ajtabjs)
 - [Chill with You: Lo-Fi Story](https://github.com/longurara/ChillWithYou_Wasm) - port by [Long](https://github.com/longurara/)
 - [Choicer Voicere](https://github.com/Nawsif/ChoicerVoicer) - port by [SonicJC](https://discord.com/users/1396213506721714179)
 - [Christmas Massacre](https://github.com/web-ports/christmas-massacre) - port by [98corbins](https://98.c0rbin.fun/)
