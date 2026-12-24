@@ -73,6 +73,7 @@
 - [Brotato](https://github.com/degloved-net/brotato-web), [2](https://github.com/BlueGameMC/BrotatoWeb), [3](https://github.com/gays-studio/brotato-webport/) - ported by [Cirsius](https://github.com/Cirsius)
 - [BROTHER!!! Save him! – Hardcore Platformer](https://github.com/play-brother/BROTHER) - port by [M4ST3R_H4V0C](https://github.com/play-brother)
 - [Buckshot Roulette](https://github.com/genizy/web-port/tree/main/buckshot-roulette), [2](https://github.com/Stratus-Games/Buckshot-NEWEST-Port) - Ported by [bread](https://github.com/genizy), latest ver by glitch
+- [Burglin' Gnomes](https://gnomis.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Bus Derby](http://busderby.zaddy.space/) - port by [zaddy](https://bio.zaddy.space)
 - [Call of Duty 4: Modern Warfare](https://github.com/linkawaken1979-alt/kisakcod) - port by [slqnt](https://github.com/slqntdevss)
 - [Call of Duty: Black Ops](https://vel.gg/bsz)
@@ -104,6 +105,7 @@
 - [Click to Ten](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/click-to-ten) - port by [BestSpark687090](https://github.com/BestSpark687090)
 - [Clover Pit](https://github.com/web-ports/clover-pit) - port by [bread](https://github.com/genizy)
 - [Clustertruck](https://github.com/wasmdotrip/Clustertruck-Port) - port by [NotRexed](https://github.com/NotRexed)
+- [CookieRun: Kingdom](https://crkgame.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Cooking Fever](https://cf.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Counter Strike 1.6](https://github.com/woahhcrackers/Global-Strike) - port by [crackers](https://github.com/woahhcrackers/Global-Strike)
 - [Counter Strike 2019](https://webstrike.me) - port by [onpeek](https://github.com/onpeek)
