@@ -36,6 +36,7 @@
 - [Apes vs Helium](https://github.com/bubbls/UGS-Assets/tree/main/apesvshelium), [2](https://github.com/AlexBoops/apesvshelium-port) - port by [slqnt](https://github.com/slqntdevss)
 - [Apotheon](https://github.com/degloved-net/Apotheon) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [Arco](https://github.com/degloved-net/arco) - port by [cirsius](https://github.com/cirsius)
+- [Army of Darkness: Defense](https://github.com/AlexBoops/AOD-Defense-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Astroneer](https://github.com/Kasisondr/astroneer-webport) - port by [kas](https://github.com/Kasisondr)
 - [-b](https://github.com/web-ports/baldi-mods/tree/main/-b) - port by [bog](https://github.com/puffrs)
 - [Backrooms](https://github.com/aKevbo/lumassets/tree/main/backrooms)
