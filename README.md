@@ -254,6 +254,7 @@
 - [Hotline Miami](https://github.com/genizy/web-port/tree/main/hotline-miami) - Ported by [98Corbins](https://98.c0rbin.fun/)
 - [How to Fish](https://github.com/NotRexed/HowToFishPort) - port by [NotRexed](https://github.com/NotRexed)
 - [Human Fall Flat](https://github.com/Down1oads/HumanFallFlat-WebPort) - port by [down1oads](https://github.com/Down1oads)
+- [Hurricane Outbreak](https://github.com/AlexBoops/hurricane-outbreak-port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [HYDROGEN](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/hydrogen) - port by [BestSpark687090](https://github.com/BestSpark687090)
 - [I Spoke to God](https://github.com/degloved-net/i-spoke-to-god) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [I.RULE](https://github.com/spawndotenter/I.RULE-webport) - port by [spawn](https://github.com/spawndotenter?tab=repositories)
