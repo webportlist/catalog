@@ -198,7 +198,7 @@
 - [Free Heroes of Might and Magic II](https://github.com/Carter54git/fheroes-1.1.17-ported-to-web) - port by [Carter54](https://github.com/Carter54git)
 - [Fundamental Paper Novel](https://github.com/bubbls/ports/tree/main/fpn-FULLY_RECRAFTED-web) - port by [bubbls](https://github.com/bubbls)
 - [Gabriel's Awesome Schoolhouse](https://github.com/web-ports/gash) - port by [bread](https://github.com/genizy)
-- [Gamble with Your Friends](https://github.com/Camzzz-vrgt/gamble-with-your-friends-web/tree/main/game) - port by [Camzzz](https://github.com/Camzzz-vrgt)
+- [Gamble with Your Friends](https://github.com/Camzzz-vrgt/gamble-with-your-friends-web/tree/main/game), [multiplayer](https://github.com/AlexBoops/GWYF-port) - port by [Camzzz](https://github.com/Camzzz-vrgt)
 - [Gambonanza](https://github.com/AlexBoops/Gambonanza-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Gang Beasts](https://github.com/jmhq20120212-cmd/GangBeast-WebPort) - port by [teaser.lua](https://github.com/teaserlua)
 - [Garfield Kart](https://github.com/prismarinecomplexity/Garfield-Kart-Web-Port) - port by [prismarine](https://github.com/prismarinecomplexity)
