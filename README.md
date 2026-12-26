@@ -507,6 +507,7 @@
 - [Toontown Online](https://github.com/Nickitous/Toontown-Online-HTML-Port-) - port by [Nicko](https://github.com/Nickitous)
 - [Tornado: Research and Rescue](https://github.com/IordBeerus/Tornado-Research-Rescue-port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Totally Accurate Battle Simulator](https://github.com/web-ports/tabs), [2](https://github.com/Reeyuki/Tabs) - port by bread, reeyuki
+- [Trackmania Nations Forever](https://tmnf.streefland.co.uk/)
 - [Traffic Racer](https://github.com/genizy/traffic-racer) - port by [bread](https://github.com/genizy)
 - [Trees Hate You](https://github.com/thirstygithub/fugglelatougin) - port by [thugalicious](https://github.com/thirstygithub)
 - [TriZon](https://github.com/degloved-net/trizon) - port by [cirsius](https://github.com/cirsius)
