@@ -369,6 +369,7 @@
 - [Plague Inc: Evolved](https://github.com/Reeyuki/PlagueIncEvolved) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Plants vs Zombies: Fusion](https://github.com/gays-studio/pvzfusion), [2](https://github.com/AlexBoops/PVZF-Port), [optimized](https://github.com/spawndotenter/PVZF-Port-Optimized) - port by [aj](https://github.com/ajtabjs)
 - [Plants vs Zombies: GOTY Edition](https://github.com/wszqkzqk/PvZ-Portable), [2](https://github.com/web-ports/pvz), [3](https://github.com/ajtabjs/pvzdeploy) - ported by [Zhou Qiankang](https://github.com/wszqkzqk)
+- [Plants vs Zombies: Heroes](https://github.com/AlexBoops/pvz-heros-port/tree/main) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Please, Don't Touch Anything 3D](https://github.com/3cfl/pdta3d-webport) - port by [apollo](https://github.com/3cfl)
 - [Pocket Mortys](https://github.com/jillzebo/pocketmortys-web) - port by [jilzebo](https://github.com/jillzebo)
 - [Poppy Playtime: Chapter 4](https://lumen-assets.theblehlollipop.workers.dev/?k=46f0ef13ccf93518195237e99819a134d719b80eae188c9c) - port by [Lollipop](https://github.com/TheBlehLollipop)
