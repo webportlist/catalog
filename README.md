@@ -302,7 +302,7 @@
 - [Mario Vs. Luigi](https://github.com/DominumNetwork/MarioVsLuigi-Web/)
 - [Mario Kart Wii](https://github.com/4Sakens/mkw-web) - port by [4sakens](https://github.com/4Sakens)
 - [MECCHA CHAMELEON](https://github.com/mynamescrax/gamesforaetheris/tree/main/mechachameleon) - port by [crax](https://github.com/mynamescrax)
-- [Megabonk](https://github.com/phaymq/megabonk-webport) - port by [swabbed](https://github.com/phaymq)
+- [Megabonk](https://github.com/phaymq/megabonk-webport), [2](https://github.com/ajtabjs/wl-ports2/tree/main/megabonk) - port by [swabbed](https://github.com/phaymq)
 - [Melatonin](https://melatonin.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Meowdoku!](https://github.com/c00lkiddtech/md-) - port by [Oblivion](https://github.com/c00lkiddtech)
 - [Meteor 60 Seconds](https://github.com/ThatWirdGuy/Meteor-60-Seconds-Web) - port by [ThatWirdGuy](https://github.com/ThatWirdGuy)
