@@ -188,6 +188,7 @@
 - [Five Nights at Frickbear's 3](https://github.com/Reeyuki/frickbears3port/) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Five Nights at Shrek's Hotel 2](https://github.com/AlexBoops/FNASH2/) - port by [Eric Larpman](https://github.com/AlexBoops)
 - [Five Nights at Treasure Island](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island), [1.2.2](https://github.com/IordBeerus/Five-Nights-at-Treasure-Island-V1.2.2-Webport) - port by [thatmilkdude](https://github.com/IordBeerus)
+- [Five Nights at Wario's](https://github.com/IordBeerus/Five-Nights-at-Wario-s-Port) - port by [thatmilkdude](https://github.com/IordBeerus)
 - [Five Nights in Anime 3D](https://github.com/Reeyuki/fivenightsanime3dport) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Flow Free](https://nawsif.github.io/flowrip/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Fun With Ragdolls](https://github.com/eazy-man/shHH/tree/main/unity/ragdoll/) 
