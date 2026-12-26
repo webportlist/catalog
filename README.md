@@ -444,6 +444,7 @@
 - [Speed Stars](https://github.com/genizy/web-port/tree/main/speed-stars) - Ported by [98Corbins](https://98.c0rbin.fun/)
 - [Spiderheck](https://github.com/Lexleethor/spiderheck)
 - [Spiral Roll](https://nostaligafun.pages.dev/games/games-accualy/ANDROID/SpiralRoll_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
+- [Splatoon 2](https://github.com/woahhcrackers/Splattershot-Web) - port by [crackers](https://github.com/woahhcrackers)
 - [S.P.L.I.T](https://github.com/degloved-net/s.p.l.i.t) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [SpongeGlock SquarePants](https://nostaligafun.pages.dev/games/games-accualy/OTHER/SpongeGlockSquarePants_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Spore](https://github.com/SomeRandomFella/portsandrips/tree/master/spore) - port by [sexyplankton](https://github.com/SomeRandomFella)
