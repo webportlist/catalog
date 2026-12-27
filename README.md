@@ -452,7 +452,7 @@
 - [Splatoon 2](https://github.com/woahhcrackers/Splattershot-Web) - port by [crackers](https://github.com/woahhcrackers)
 - [S.P.L.I.T](https://github.com/degloved-net/s.p.l.i.t) - port by [gurtmuncher](https://github.com/gurtmuncher)
 - [SpongeGlock SquarePants](https://nostaligafun.pages.dev/games/games-accualy/OTHER/SpongeGlockSquarePants_Data/) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
-- [Spore](https://github.com/SomeRandomFella/portsandrips/tree/master/spore) - port by [sexyplankton](https://github.com/SomeRandomFella)
+- [Spore](https://github.com/SomeRandomFella/portsandrips/tree/master/spore) - port by [hardworkingshrimps](https://discord.com/users/1401307783516655820)
 - [SRB2 Kart](https://github.com/skyleite/Kart-Public-WASM/) - ported by [skyleite](https://github.com/skyleite)
 - [Stardew Valley](https://github.com/degloved-net/stardew-wasm) - port by [cirsius](https://github.com/Cirsius)
 - [Startup Company](https://github.com/AlexBoops/Startup-Company-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
