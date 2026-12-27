@@ -145,6 +145,7 @@
 - [Draw a Stickman: Epic](https://github.com/Stratus-Games/Draw-A-Stickman-Epic-Webport) - port by [Glitch](https://github.com/Stratus-Games)
 - [Dreams of Aether](https://github.com/staticrecomps/dreams-of-aether) - port by [aj](https://github.com/ajtabjs)
 - [Druken Goddess Reflux](https://github.com/longurara/drunken_wasm) - port by [Long](https://github.com/longurara/)
+- [Duck Life 7: Battle](https://github.com/bubbls/UGS-Assets/tree/459835670515536e0f7ecec6c127d11ef8fa2a82/duck%20life%20battle/) - port by [bubbls](https://github.com/bubbls)
 - [Duck Life 8: Adventure](https://github.com/web-ports/duck-8) - Ported by [bog](https://github.com/puffrs)
 - [Dude, Stop](https://github.com/dashiellbenton/ports/tree/main/dudestop) - Ported by [dasher](https://github.com/dashiellbenton)
 - [Dumb Ways to Die (v1.6)](https://github.com/web-ports/dumb-ways-to-die) - port by [bread](https://github.com/genizy)
