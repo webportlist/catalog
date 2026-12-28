@@ -107,6 +107,7 @@
 - [Click to Ten](https://github.com/BestSpark687090/bestspark-web-ports/tree/main/click-to-ten) - port by [BestSpark687090](https://github.com/BestSpark687090)
 - [Clover Pit](https://github.com/web-ports/clover-pit) - port by [bread](https://github.com/genizy)
 - [Clustertruck](https://github.com/wasmdotrip/Clustertruck-Port) - port by [NotRexed](https://github.com/NotRexed)
+- [Content Warning](https://github.com/thirstygithub/content-warning-web) - port by [thugalicious](https://github.com/thirstygithub)
 - [CookieRun: Kingdom](https://crkgame.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Cooking Fever](https://cf.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Counter Strike 1.6](https://github.com/woahhcrackers/Global-Strike) - port by [crackers](https://github.com/woahhcrackers/Global-Strike)
