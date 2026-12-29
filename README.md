@@ -98,7 +98,7 @@
 - [Choicer Voicere](https://github.com/Nawsif/ChoicerVoicer) - port by [SonicJC](https://discord.com/users/1396213506721714179)
 - [Christmas Massacre](https://github.com/web-ports/christmas-massacre) - port by [98corbins](https://98.c0rbin.fun/)
 - [Chuchel](https://github.com/phaymq/chuchel-webport) - port by [swabbed](https://github.com/phaymq)
-- [Clash Royale](https://github.com/TS-DEV-DEBUG-V2/ClashRoyaleWebportServer-) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
+- [Clash Royale](https://github.com/TS-DEV-DEBUG-V2/ClashRoyaleWebport) - port by [ts](https://github.com/TS-DEV-DEBUG-V2)
 - [Class of '09](https://github.com/genizy/web-port/tree/main/class-of-09), [2](https://github.com/AlexBoops/C09 (full game)) - Ported by [bread](https://github.com/genizy), 2nd by EDUrocks
 - [Class of '09: The Flip Side](https://github.com/AlexBoops/TFS) - Ported by [EDUrocks](https://github.com/EDUrocks-Group)
 - [Class of '09: The Re-Up](https://github.com/AlexBoops/tru) - Ported by [EDUrocks](https://github.com/EDUrocks-Group)
