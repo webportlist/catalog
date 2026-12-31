@@ -573,6 +573,7 @@
 - [Youtubers Life OMG!](https://github.com/Reeyuki/ytlifeomg) - port by [reeyuki](https://reeyuki.neocities.org/)
 - [Yume Nikki](https://github.com/genizy/web-port/tree/main/yume-nikki) - Ported by [bread](https://github.com/genizy)
 - [Zato](https://github.com/z4laxis/ZatoWebport) - port by [zalaxis](https://github.com/z4laxis)
+- [Zuma](https://github.com/interloper-mym/zuma-web-port) - port by [mym](https://github.com/interloper-mym)
 
 
 ## Credits:
