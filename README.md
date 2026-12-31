@@ -134,6 +134,7 @@
 - [Diablo](https://github.com/JohnImril/diablo_web)
 - [Dice a Million](https://github.com/NotRexed/Unblocked-Games/tree/main/diceamillion) - port by [NotRexed](https://github.com/NotRexed)
 - [Dictators:No Peace Countryballs](https://github.com/web-ports/countryballsdictator) - port by [bread](https://github.com/genizy)
+- [Die For The Lich](https://github.com/degloved-net/die-lich-web) - port by [cirsius](https://github.com/cirsius)
 - [Digital Logic Simulator](https://github.com/thecheetoman/DLSWebPort)
 - [Dome Keeper](https://github.com/Nawsif/dome-keeper) - port by [zaddy](https://bio.zaddy.space)
 - [Domino Sandbox](https://github.com/SnakierdoorCode/GAMES/tree/main/Ports/DOMINOGAME) - port by [Musashi](https://github.com/SnakierdoorCode)
