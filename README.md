@@ -148,6 +148,7 @@
 - [Don't Starve Together](https://github.com/longurara/DontStarveWasm) - port by [Long](https://github.com/longurara/)
 - [Doom 3](https://github.com/web-ports/doom-3), [original](https://github.com/gabrielcuvillier/d3wasm) - Ported by [98corbins](https://98.c0rbin.fun/), [gabrielcuvillier](https://github.com/gabrielcuvillier)
 - [Doom Engine](https://github.com/GMH-Code/Dwasm) - port by [GMH-Code](https://github.com/GMH-Code)
+- [Downhill Bowling](https://github.com/ashtonmkatz-ops/downhill-bowling-web) - port by [0opsb0y](https://github.com/ashtonmkatz-ops)
 - [Downhill Bowling 2](https://github.com/ashtonmkatz-ops/downhill-bowling-2-web) - port by [0opsb0y](https://github.com/ashtonmkatz-ops)
 - [Draw a Stickman: Epic](https://github.com/Stratus-Games/Draw-A-Stickman-Epic-Webport) - port by [Glitch](https://github.com/Stratus-Games)
 - [Dreams of Aether](https://github.com/staticrecomps/dreams-of-aether) - port by [aj](https://github.com/ajtabjs)
