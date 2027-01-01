@@ -176,6 +176,7 @@
 - [FIH](https://github.com/InsayneBoko/fih-port/tree/main/port) - port by [InsayneBoko](https://github.com/InsayneBoko)
 - [Finals Week](https://finalsweek.zaddy.space) - port by [zaddy](https://bio.zaddy.space)
 - [Find The Needle](https://nawsif.github.io/FindTheNeedle/) - port by [zaddy](https://bio.zaddy.space)
+- [Fire Emblem: Fortune's Weave](https://github.com/longurara/EmblemWeave/tree/web/webgpu-runtime)
 - [FISH](https://github.com/web-ports/fish) - port by [bread](https://github.com/genizy)
 - [Five Hearts Under One Roof](https://github.com/linkawaken1979-alt/five-hearts-under-one-roof-web/tree/main) - port by [vietguy](https://github.com/linkawaken1979-alt)
 - [Five Nights at Candy's 1](https://github.com/web-ports/fnac/tree/main/1) - Ported by [breadbb](https://gn-math.dev)
