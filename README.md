@@ -538,6 +538,7 @@
 - [Trees Hate You](https://github.com/thirstygithub/fugglelatougin) - port by [thugalicious](https://github.com/thirstygithub)
 - [TriZon](https://github.com/degloved-net/trizon) - port by [cirsius](https://github.com/cirsius)
 - [Trombone Champ](https://github.com/degloved-net/trombone-champ) - port by [gurtmuncher](https://github.com/gurtmuncher)
+- [Truck-kun is Supporting Me from Another World?!](https://github.com/degloved-net/truck-kun-web) - port by [cirsius](https://github.com/cirsius)
 - [Turbo Dismount](https://nawsif.github.io/turbodismount/) - port by [zaddy](https://bio.zaddy.space)
 - [Twilight Monk](https://github.com/turg1991/PORTS/tree/main/Twilight%20Monk/) - port by [turg1991](https://github.com/turg1991)
 - [ULTRAKILL](https://monoxide.dev/ultrakill), [enhanced](https://github.com/NarmakTwo/UltimaCaedes) - port by nebula & [LifeNock](https://github.com/lifenock), enhanced by [kamran](https://github.com/NarmakTwo)
