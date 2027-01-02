@@ -474,6 +474,7 @@
 - [SRB2 Kart](https://github.com/skyleite/Kart-Public-WASM/) - ported by [skyleite](https://github.com/skyleite)
 - [Stardew Valley](https://github.com/degloved-net/stardew-wasm) - port by [cirsius](https://github.com/Cirsius)
 - [Startup Company](https://github.com/AlexBoops/Startup-Company-Port) - port by [Eric Larpman](https://github.com/AlexBoops)
+- [Steins; Gate](https://github.com/degloved-net/steins-gate-web) - port by [cirsius](https://github.com/Cirsius)
 - [Stick Fight: The Game](https://github.com/Nawsif/sftg-web) - port by [zaddy](https://bio.zaddy.space)
 - [Stick It To The Stickman (itch.io)](https://github.com/mightyhammerheadtree/sittsm-web) - port by [mht](https://github.com/mightyhammerheadtree)
 - [Stick with It](https://github.com/slqntdevss/StickWithItPort) - port by [slqnt](https://github.com/slqntdevss)
